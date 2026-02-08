@@ -1,0 +1,16 @@
+
+
+#Core Machine Learning
+tensorflow>=2.15.0
+numpy>=1.23.5
+
+#Data Processing
+pandas>=2.0.0
+scikit-learn>=1.2.0
+
+#Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+#Project Utility
+Usage: pip install -r requirements.txt
